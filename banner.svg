@@ -1,0 +1,46 @@
+<svg width="1200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Green accent bar -->
+  <rect x="0" y="0" width="8" height="300" fill="#00ff7f"/>
+
+  <!-- Product title -->
+  <text x="60" y="100" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="48" font-weight="bold" fill="#ffffff">
+    Atlassian Jira CLI
+  </text>
+
+  <!-- Description -->
+  <text x="60" y="140" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="20" fill="#888888">
+    Issue tracking &amp; agile project management
+  </text>
+
+  <!-- npm install command box -->
+  <rect x="60" y="190" width="680" height="60" rx="8" fill="#1e1e1e" stroke="#333333" stroke-width="1"/>
+  <text x="80" y="228" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="18" fill="#00ff7f">
+    $ npm install -g @ktmcp-cli/atlassian
+  </text>
+
+  <!-- Terminal window badge -->
+  <rect x="980" y="100" width="180" height="100" rx="4" fill="#0a0e0f" stroke="#00ff7f" stroke-width="2"/>
+
+  <!-- Traffic lights -->
+  <circle cx="995" cy="115" r="3" fill="#ff5f56"/>
+  <circle cx="1010" cy="115" r="3" fill="#ffbd2e"/>
+  <circle cx="1025" cy="115" r="3" fill="#27c93f"/>
+
+  <!-- Terminal text -->
+  <text x="995" y="150" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="14" fill="#00ff7f">
+    $ kill -9
+  </text>
+  <text x="995" y="175" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="16" font-weight="bold" fill="#ffffff">
+    MCP
+  </text>
+</svg>
