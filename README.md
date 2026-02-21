@@ -104,3 +104,7 @@ No server to run. No protocol overhead. Just install and go.
 ## License
 
 MIT — Part of the [Kill The MCP](https://killthemcp.com) project.
+
+## Support This Project
+
+If you find this CLI useful, we'd appreciate support across Reddit, Twitter, Hacker News, or Moltbook. Please be mindful - these are real community accounts. Contributors who can demonstrate their support helped advance KTMCP will have their PRs and feature requests prioritized.
